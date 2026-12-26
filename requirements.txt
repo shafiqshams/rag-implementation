@@ -1,0 +1,8 @@
+groq
+sentence-transformers
+faiss-cpu
+pypdf
+numpy
+matplotlib
+scikit-learn
+python-dotenv
